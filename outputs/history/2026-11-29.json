@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-11-29 02:55 UTC",
+  "date": "2026-11-29",
+  "game_count": 2,
+  "games": [
+    {
+      "game_id": "401922232",
+      "game_date": "2026-11-29",
+      "away_team": "Queens University Royals",
+      "home_team": "Houston Cougars",
+      "game_time": "4:00 PM ET",
+      "neutral_site": false,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 69.5,
+      "predicted_home_score": 73.0,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": 158.5,
+      "sportsbook": "Consensus",
+      "over_odds": -110,
+      "under_odds": -110,
+      "differential": -16.0,
+      "abs_differential": 16.0,
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-11-29 02:55 UTC"
+    },
+    {
+      "game_id": "401911189",
+      "game_date": "2026-11-29",
+      "away_team": "Memphis Tigers",
+      "home_team": "Dayton Flyers",
+      "game_time": "1:00 PM ET",
+      "neutral_site": true,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 71.2,
+      "predicted_home_score": 71.2,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": 153.0,
+      "sportsbook": "Consensus",
+      "over_odds": -115,
+      "under_odds": -105,
+      "differential": -10.5,
+      "abs_differential": 10.5,
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-11-29 02:55 UTC"
+    }
+  ]
+}
