@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 04:22 UTC",
+  "generated_at": "2026-12-01 07:32 UTC",
   "date": "2026-12-01",
   "game_count": 11,
   "games": [
@@ -23,7 +23,7 @@
       "differential": -19.0,
       "abs_differential": 19.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-01 04:22 UTC"
+      "run_timestamp": "2026-12-01 07:32 UTC"
     },
     {
       "game_id": "401909744",
@@ -40,12 +40,12 @@
       "confidence_score": 0.28,
       "market_total": 161.0,
       "sportsbook": "Consensus",
-      "over_odds": -110,
-      "under_odds": -110,
+      "over_odds": -114,
+      "under_odds": -106,
       "differential": -18.5,
       "abs_differential": 18.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-01 04:22 UTC"
+      "run_timestamp": "2026-12-01 07:32 UTC"
     },
     {
       "game_id": "401909790",
@@ -60,14 +60,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 158.5,
+      "market_total": 159.0,
       "sportsbook": "Consensus",
-      "over_odds": -110,
-      "under_odds": -110,
-      "differential": -16.0,
-      "abs_differential": 16.0,
+      "over_odds": -114,
+      "under_odds": -106,
+      "differential": -16.5,
+      "abs_differential": 16.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-01 04:22 UTC"
+      "run_timestamp": "2026-12-01 07:32 UTC"
     },
     {
       "game_id": "401921873",
@@ -89,7 +89,7 @@
       "differential": -14.0,
       "abs_differential": 14.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-01 04:22 UTC"
+      "run_timestamp": "2026-12-01 07:32 UTC"
     },
     {
       "game_id": "401920683",
@@ -104,14 +104,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 155.5,
+      "market_total": 156.0,
       "sportsbook": "Consensus",
-      "over_odds": -115,
-      "under_odds": -105,
-      "differential": -13.0,
-      "abs_differential": 13.0,
+      "over_odds": -107,
+      "under_odds": -113,
+      "differential": -13.5,
+      "abs_differential": 13.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-01 04:22 UTC"
+      "run_timestamp": "2026-12-01 07:32 UTC"
     },
     {
       "game_id": "401909731",
@@ -126,14 +126,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 154.5,
+      "market_total": 152.5,
       "sportsbook": "Consensus",
-      "over_odds": -114,
-      "under_odds": -106,
-      "differential": -12.0,
-      "abs_differential": 12.0,
+      "over_odds": -111,
+      "under_odds": -108,
+      "differential": -10.0,
+      "abs_differential": 10.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-01 04:22 UTC"
+      "run_timestamp": "2026-12-01 07:32 UTC"
     },
     {
       "game_id": "401906775",
@@ -148,36 +148,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 152.5,
+      "market_total": 151.5,
       "sportsbook": "Consensus",
       "over_odds": -114,
       "under_odds": -106,
-      "differential": -10.0,
-      "abs_differential": 10.0,
+      "differential": -9.0,
+      "abs_differential": 9.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-01 04:22 UTC"
-    },
-    {
-      "game_id": "401906854",
-      "game_date": "2026-12-01",
-      "away_team": "Florida State Seminoles",
-      "home_team": "Tennessee Volunteers",
-      "game_time": "7:00 PM ET",
-      "neutral_site": false,
-      "status": "scheduled",
-      "ensemble_total": 142.5,
-      "predicted_away_score": 69.5,
-      "predicted_home_score": 73.0,
-      "predicted_possessions": 68.5,
-      "confidence_score": 0.28,
-      "market_total": 150.0,
-      "sportsbook": "Consensus",
-      "over_odds": -105,
-      "under_odds": -115,
-      "differential": -7.5,
-      "abs_differential": 7.5,
-      "edge_side": "UNDER",
-      "run_timestamp": "2026-12-01 04:22 UTC"
+      "run_timestamp": "2026-12-01 07:32 UTC"
     },
     {
       "game_id": "401909710",
@@ -194,12 +172,34 @@
       "confidence_score": 0.28,
       "market_total": 150.0,
       "sportsbook": "Consensus",
-      "over_odds": -110,
-      "under_odds": -110,
+      "over_odds": -108,
+      "under_odds": -112,
       "differential": -7.5,
       "abs_differential": 7.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-01 04:22 UTC"
+      "run_timestamp": "2026-12-01 07:32 UTC"
+    },
+    {
+      "game_id": "401906854",
+      "game_date": "2026-12-01",
+      "away_team": "Florida State Seminoles",
+      "home_team": "Tennessee Volunteers",
+      "game_time": "7:00 PM ET",
+      "neutral_site": false,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 69.5,
+      "predicted_home_score": 73.0,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": 149.5,
+      "sportsbook": "Consensus",
+      "over_odds": -110,
+      "under_odds": -110,
+      "differential": -7.0,
+      "abs_differential": 7.0,
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-12-01 07:32 UTC"
     },
     {
       "game_id": "401920383",
@@ -221,7 +221,7 @@
       "differential": -7.0,
       "abs_differential": 7.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-01 04:22 UTC"
+      "run_timestamp": "2026-12-01 07:32 UTC"
     },
     {
       "game_id": "401921875",
@@ -236,14 +236,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 147.0,
+      "market_total": 146.5,
       "sportsbook": "Consensus",
       "over_odds": -116,
       "under_odds": -105,
-      "differential": -4.5,
-      "abs_differential": 4.5,
+      "differential": -4.0,
+      "abs_differential": 4.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-01 04:22 UTC"
+      "run_timestamp": "2026-12-01 07:32 UTC"
     }
   ]
 }
