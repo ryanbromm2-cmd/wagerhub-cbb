@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 12:11 UTC",
+  "generated_at": "2026-12-02 14:19 UTC",
   "date": "2026-12-02",
   "game_count": 7,
   "games": [
@@ -16,14 +16,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 170.0,
+      "market_total": 169.5,
       "sportsbook": "Consensus",
-      "over_odds": -105,
-      "under_odds": -115,
-      "differential": -27.5,
-      "abs_differential": 27.5,
+      "over_odds": -110,
+      "under_odds": -110,
+      "differential": -27.0,
+      "abs_differential": 27.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-02 12:11 UTC"
+      "run_timestamp": "2026-12-02 14:19 UTC"
     },
     {
       "game_id": "401920430",
@@ -45,29 +45,7 @@
       "differential": -11.0,
       "abs_differential": 11.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-02 12:11 UTC"
-    },
-    {
-      "game_id": "401921879",
-      "game_date": "2026-12-02",
-      "away_team": "Washington Huskies",
-      "home_team": "USC Trojans",
-      "game_time": "10:30 PM ET",
-      "neutral_site": false,
-      "status": "scheduled",
-      "ensemble_total": 142.5,
-      "predicted_away_score": 69.5,
-      "predicted_home_score": 73.0,
-      "predicted_possessions": 68.5,
-      "confidence_score": 0.28,
-      "market_total": 152.5,
-      "sportsbook": "Consensus",
-      "over_odds": -108,
-      "under_odds": -111,
-      "differential": -10.0,
-      "abs_differential": 10.0,
-      "edge_side": "UNDER",
-      "run_timestamp": "2026-12-02 12:11 UTC"
+      "run_timestamp": "2026-12-02 14:19 UTC"
     },
     {
       "game_id": "401921647",
@@ -84,12 +62,12 @@
       "confidence_score": 0.28,
       "market_total": 152.0,
       "sportsbook": "Consensus",
-      "over_odds": -106,
-      "under_odds": -114,
+      "over_odds": -116,
+      "under_odds": -105,
       "differential": -9.5,
       "abs_differential": 9.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-02 12:11 UTC"
+      "run_timestamp": "2026-12-02 14:19 UTC"
     },
     {
       "game_id": "401921878",
@@ -111,7 +89,29 @@
       "differential": -9.0,
       "abs_differential": 9.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-02 12:11 UTC"
+      "run_timestamp": "2026-12-02 14:19 UTC"
+    },
+    {
+      "game_id": "401921879",
+      "game_date": "2026-12-02",
+      "away_team": "Washington Huskies",
+      "home_team": "USC Trojans",
+      "game_time": "10:30 PM ET",
+      "neutral_site": false,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 69.5,
+      "predicted_home_score": 73.0,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": 151.5,
+      "sportsbook": "Consensus",
+      "over_odds": -108,
+      "under_odds": -112,
+      "differential": -9.0,
+      "abs_differential": 9.0,
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-12-02 14:19 UTC"
     },
     {
       "game_id": "401921877",
@@ -133,7 +133,7 @@
       "differential": 4.0,
       "abs_differential": 4.0,
       "edge_side": "OVER",
-      "run_timestamp": "2026-12-02 12:11 UTC"
+      "run_timestamp": "2026-12-02 14:19 UTC"
     },
     {
       "game_id": "401917921",
@@ -148,14 +148,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 142.0,
+      "market_total": 143.0,
       "sportsbook": "Consensus",
-      "over_odds": -110,
-      "under_odds": -110,
-      "differential": 0.5,
+      "over_odds": -105,
+      "under_odds": -116,
+      "differential": -0.5,
       "abs_differential": 0.5,
-      "edge_side": "OVER",
-      "run_timestamp": "2026-12-02 12:11 UTC"
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-12-02 14:19 UTC"
     }
   ]
 }
