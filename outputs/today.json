@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 14:19 UTC",
+  "generated_at": "2026-12-02 17:19 UTC",
   "date": "2026-12-02",
   "game_count": 7,
   "games": [
@@ -16,14 +16,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 169.5,
+      "market_total": 169.0,
       "sportsbook": "Consensus",
-      "over_odds": -110,
-      "under_odds": -110,
-      "differential": -27.0,
-      "abs_differential": 27.0,
+      "over_odds": -105,
+      "under_odds": -115,
+      "differential": -26.5,
+      "abs_differential": 26.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-02 14:19 UTC"
+      "run_timestamp": "2026-12-02 17:19 UTC"
     },
     {
       "game_id": "401920430",
@@ -38,14 +38,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 153.5,
+      "market_total": 154.5,
       "sportsbook": "Consensus",
-      "over_odds": -108,
-      "under_odds": -112,
-      "differential": -11.0,
-      "abs_differential": 11.0,
+      "over_odds": -105,
+      "under_odds": -115,
+      "differential": -12.0,
+      "abs_differential": 12.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-02 14:19 UTC"
+      "run_timestamp": "2026-12-02 17:19 UTC"
     },
     {
       "game_id": "401921647",
@@ -62,12 +62,12 @@
       "confidence_score": 0.28,
       "market_total": 152.0,
       "sportsbook": "Consensus",
-      "over_odds": -116,
-      "under_odds": -105,
+      "over_odds": -105,
+      "under_odds": -115,
       "differential": -9.5,
       "abs_differential": 9.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-02 14:19 UTC"
+      "run_timestamp": "2026-12-02 17:19 UTC"
     },
     {
       "game_id": "401921878",
@@ -89,7 +89,7 @@
       "differential": -9.0,
       "abs_differential": 9.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-02 14:19 UTC"
+      "run_timestamp": "2026-12-02 17:19 UTC"
     },
     {
       "game_id": "401921879",
@@ -111,7 +111,7 @@
       "differential": -9.0,
       "abs_differential": 9.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-02 14:19 UTC"
+      "run_timestamp": "2026-12-02 17:19 UTC"
     },
     {
       "game_id": "401921877",
@@ -133,7 +133,7 @@
       "differential": 4.0,
       "abs_differential": 4.0,
       "edge_side": "OVER",
-      "run_timestamp": "2026-12-02 14:19 UTC"
+      "run_timestamp": "2026-12-02 17:19 UTC"
     },
     {
       "game_id": "401917921",
@@ -150,12 +150,12 @@
       "confidence_score": 0.28,
       "market_total": 143.0,
       "sportsbook": "Consensus",
-      "over_odds": -105,
-      "under_odds": -116,
+      "over_odds": -113,
+      "under_odds": -107,
       "differential": -0.5,
       "abs_differential": 0.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-02 14:19 UTC"
+      "run_timestamp": "2026-12-02 17:19 UTC"
     }
   ]
 }
