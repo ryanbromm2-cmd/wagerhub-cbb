@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-03 16:12 UTC",
+  "date": "2026-12-03",
+  "game_count": 1,
+  "games": [
+    {
+      "game_id": "401916292",
+      "game_date": "2026-12-03",
+      "away_team": "Western Illinois Leathernecks",
+      "home_team": "Indiana Hoosiers",
+      "game_time": "6:00 PM ET",
+      "neutral_site": false,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 69.5,
+      "predicted_home_score": 73.0,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": 143.5,
+      "sportsbook": "Consensus",
+      "over_odds": -108,
+      "under_odds": -112,
+      "differential": -1.0,
+      "abs_differential": 1.0,
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-12-03 16:12 UTC"
+    }
+  ]
+}
