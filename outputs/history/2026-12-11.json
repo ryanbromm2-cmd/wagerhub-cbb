@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 08:22 UTC",
+  "generated_at": "2026-12-11 11:28 UTC",
   "date": "2026-12-11",
   "game_count": 1,
   "games": [
@@ -23,7 +23,7 @@
       "differential": 2.0,
       "abs_differential": 2.0,
       "edge_side": "OVER",
-      "run_timestamp": "2026-12-11 08:22 UTC"
+      "run_timestamp": "2026-12-11 11:28 UTC"
     }
   ]
 }
