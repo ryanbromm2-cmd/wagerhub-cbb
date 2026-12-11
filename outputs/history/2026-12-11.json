@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-11 06:54 UTC",
+  "date": "2026-12-11",
+  "game_count": 1,
+  "games": [
+    {
+      "game_id": "401906856",
+      "game_date": "2026-12-11",
+      "away_team": "Tennessee Volunteers",
+      "home_team": "Purdue Boilermakers",
+      "game_time": "8:00 PM ET",
+      "neutral_site": false,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 69.5,
+      "predicted_home_score": 73.0,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": 140.5,
+      "sportsbook": "Consensus",
+      "over_odds": -104,
+      "under_odds": -116,
+      "differential": 2.0,
+      "abs_differential": 2.0,
+      "edge_side": "OVER",
+      "run_timestamp": "2026-12-11 06:54 UTC"
+    }
+  ]
+}
