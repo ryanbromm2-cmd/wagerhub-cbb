@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 06:53 UTC",
+  "generated_at": "2026-12-12 08:37 UTC",
   "date": "2026-12-12",
   "game_count": 14,
   "games": [
@@ -23,7 +23,7 @@
       "differential": -33.0,
       "abs_differential": 33.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401909746",
@@ -45,7 +45,7 @@
       "differential": -32.0,
       "abs_differential": 32.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401906765",
@@ -67,7 +67,7 @@
       "differential": -31.5,
       "abs_differential": 31.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401920162",
@@ -89,7 +89,7 @@
       "differential": -30.0,
       "abs_differential": 30.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401925714",
@@ -111,7 +111,7 @@
       "differential": -30.0,
       "abs_differential": 30.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401916293",
@@ -133,7 +133,7 @@
       "differential": -14.5,
       "abs_differential": 14.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401917908",
@@ -155,7 +155,7 @@
       "differential": -14.5,
       "abs_differential": 14.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401920313",
@@ -177,7 +177,7 @@
       "differential": -13.5,
       "abs_differential": 13.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401918952",
@@ -199,7 +199,7 @@
       "differential": -10.5,
       "abs_differential": 10.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401906872",
@@ -221,7 +221,7 @@
       "differential": -10.5,
       "abs_differential": 10.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401924813",
@@ -243,29 +243,7 @@
       "differential": 9.0,
       "abs_differential": 9.0,
       "edge_side": "OVER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
-    },
-    {
-      "game_id": "401921690",
-      "game_date": "2026-12-12",
-      "away_team": "Missouri Tigers",
-      "home_team": "Nebraska Cornhuskers",
-      "game_time": "7:00 PM ET",
-      "neutral_site": true,
-      "status": "scheduled",
-      "ensemble_total": 142.5,
-      "predicted_away_score": 71.2,
-      "predicted_home_score": 71.2,
-      "predicted_possessions": 68.5,
-      "confidence_score": 0.28,
-      "market_total": 151.5,
-      "sportsbook": "Draftkings",
-      "over_odds": -105,
-      "under_odds": -115,
-      "differential": -9.0,
-      "abs_differential": 9.0,
-      "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401917986",
@@ -287,7 +265,29 @@
       "differential": -8.0,
       "abs_differential": 8.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
+    },
+    {
+      "game_id": "401921690",
+      "game_date": "2026-12-12",
+      "away_team": "Missouri Tigers",
+      "home_team": "Nebraska Cornhuskers",
+      "game_time": "7:00 PM ET",
+      "neutral_site": true,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 71.2,
+      "predicted_home_score": 71.2,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": 150.5,
+      "sportsbook": "Draftkings",
+      "over_odds": -110,
+      "under_odds": -110,
+      "differential": -8.0,
+      "abs_differential": 8.0,
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-12-12 08:37 UTC"
     },
     {
       "game_id": "401909792",
@@ -309,7 +309,7 @@
       "differential": -6.0,
       "abs_differential": 6.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-12 06:53 UTC"
+      "run_timestamp": "2026-12-12 08:37 UTC"
     }
   ]
 }
