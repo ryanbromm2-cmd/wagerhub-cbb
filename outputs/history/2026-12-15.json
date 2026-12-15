@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 11:05 UTC",
+  "generated_at": "2026-12-15 13:12 UTC",
   "date": "2026-12-15",
   "game_count": 5,
   "games": [
@@ -23,7 +23,7 @@
       "differential": -28.0,
       "abs_differential": 28.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-15 11:05 UTC"
+      "run_timestamp": "2026-12-15 13:12 UTC"
     },
     {
       "game_id": "401909570",
@@ -45,7 +45,7 @@
       "differential": -7.5,
       "abs_differential": 7.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-15 11:05 UTC"
+      "run_timestamp": "2026-12-15 13:12 UTC"
     },
     {
       "game_id": "401920754",
@@ -67,7 +67,7 @@
       "differential": -4.0,
       "abs_differential": 4.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-15 11:05 UTC"
+      "run_timestamp": "2026-12-15 13:12 UTC"
     },
     {
       "game_id": "401921137",
@@ -89,7 +89,7 @@
       "differential": 4.0,
       "abs_differential": 4.0,
       "edge_side": "OVER",
-      "run_timestamp": "2026-12-15 11:05 UTC"
+      "run_timestamp": "2026-12-15 13:12 UTC"
     },
     {
       "game_id": "401920689",
@@ -111,7 +111,7 @@
       "differential": 3.5,
       "abs_differential": 3.5,
       "edge_side": "OVER",
-      "run_timestamp": "2026-12-15 11:05 UTC"
+      "run_timestamp": "2026-12-15 13:12 UTC"
     }
   ]
 }
