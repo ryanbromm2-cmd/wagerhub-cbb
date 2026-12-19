@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 18:00 UTC",
+  "generated_at": "2026-12-19 20:05 UTC",
   "date": "2026-12-19",
   "game_count": 10,
   "games": [
@@ -16,14 +16,14 @@
       "predicted_home_score": 71.2,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 159.0,
+      "market_total": 158.5,
       "sportsbook": "Consensus",
       "over_odds": -113,
       "under_odds": -107,
-      "differential": -16.5,
-      "abs_differential": 16.5,
+      "differential": -16.0,
+      "abs_differential": 16.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-19 18:00 UTC"
+      "run_timestamp": "2026-12-19 20:05 UTC"
     },
     {
       "game_id": "401921677",
@@ -40,12 +40,12 @@
       "confidence_score": 0.28,
       "market_total": 157.5,
       "sportsbook": "Consensus",
-      "over_odds": -113,
-      "under_odds": -107,
+      "over_odds": -109,
+      "under_odds": -111,
       "differential": -15.0,
       "abs_differential": 15.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-19 18:00 UTC"
+      "run_timestamp": "2026-12-19 20:05 UTC"
     },
     {
       "game_id": "401925870",
@@ -60,14 +60,36 @@
       "predicted_home_score": 71.2,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 153.0,
+      "market_total": 155.0,
       "sportsbook": "Consensus",
-      "over_odds": -105,
-      "under_odds": -115,
-      "differential": -10.5,
-      "abs_differential": 10.5,
+      "over_odds": -113,
+      "under_odds": -107,
+      "differential": -12.5,
+      "abs_differential": 12.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-19 18:00 UTC"
+      "run_timestamp": "2026-12-19 20:05 UTC"
+    },
+    {
+      "game_id": "401921675",
+      "game_date": "2026-12-19",
+      "away_team": "Gonzaga Bulldogs",
+      "home_team": "Michigan State Spartans",
+      "game_time": "5:00 PM ET",
+      "neutral_site": true,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 71.2,
+      "predicted_home_score": 71.2,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": 150.5,
+      "sportsbook": "Consensus",
+      "over_odds": -107,
+      "under_odds": -113,
+      "differential": -8.0,
+      "abs_differential": 8.0,
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-12-19 20:05 UTC"
     },
     {
       "game_id": "401920883",
@@ -89,29 +111,7 @@
       "differential": -7.5,
       "abs_differential": 7.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-19 18:00 UTC"
-    },
-    {
-      "game_id": "401921675",
-      "game_date": "2026-12-19",
-      "away_team": "Gonzaga Bulldogs",
-      "home_team": "Michigan State Spartans",
-      "game_time": "5:00 PM ET",
-      "neutral_site": true,
-      "status": "scheduled",
-      "ensemble_total": 142.5,
-      "predicted_away_score": 71.2,
-      "predicted_home_score": 71.2,
-      "predicted_possessions": 68.5,
-      "confidence_score": 0.28,
-      "market_total": 150.0,
-      "sportsbook": "Consensus",
-      "over_odds": -107,
-      "under_odds": -113,
-      "differential": -7.5,
-      "abs_differential": 7.5,
-      "edge_side": "UNDER",
-      "run_timestamp": "2026-12-19 18:00 UTC"
+      "run_timestamp": "2026-12-19 20:05 UTC"
     },
     {
       "game_id": "401924862",
@@ -126,14 +126,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 146.0,
+      "market_total": 146.5,
       "sportsbook": "Consensus",
-      "over_odds": -114,
-      "under_odds": -106,
-      "differential": -3.5,
-      "abs_differential": 3.5,
+      "over_odds": -110,
+      "under_odds": -110,
+      "differential": -4.0,
+      "abs_differential": 4.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-19 18:00 UTC"
+      "run_timestamp": "2026-12-19 20:05 UTC"
     },
     {
       "game_id": "401920466",
@@ -148,14 +148,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 146.0,
+      "market_total": 146.5,
       "sportsbook": "Consensus",
-      "over_odds": -113,
-      "under_odds": -107,
-      "differential": -3.5,
-      "abs_differential": 3.5,
+      "over_odds": -110,
+      "under_odds": -110,
+      "differential": -4.0,
+      "abs_differential": 4.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-19 18:00 UTC"
+      "run_timestamp": "2026-12-19 20:05 UTC"
     },
     {
       "game_id": "401918964",
@@ -177,7 +177,7 @@
       "differential": -2.0,
       "abs_differential": 2.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-19 18:00 UTC"
+      "run_timestamp": "2026-12-19 20:05 UTC"
     },
     {
       "game_id": "401909735",
@@ -192,14 +192,14 @@
       "predicted_home_score": 71.2,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 141.0,
+      "market_total": 142.0,
       "sportsbook": "Consensus",
-      "over_odds": -107,
-      "under_odds": -113,
-      "differential": 1.5,
-      "abs_differential": 1.5,
+      "over_odds": -114,
+      "under_odds": -106,
+      "differential": 0.5,
+      "abs_differential": 0.5,
       "edge_side": "OVER",
-      "run_timestamp": "2026-12-19 18:00 UTC"
+      "run_timestamp": "2026-12-19 20:05 UTC"
     },
     {
       "game_id": "401909793",
@@ -208,7 +208,7 @@
       "home_team": "Ohio State Buckeyes",
       "game_time": "12:00 PM ET",
       "neutral_site": true,
-      "status": "scheduled",
+      "status": "live",
       "ensemble_total": 142.5,
       "predicted_away_score": 71.2,
       "predicted_home_score": 71.2,
@@ -221,7 +221,7 @@
       "differential": null,
       "abs_differential": null,
       "edge_side": null,
-      "run_timestamp": "2026-12-19 18:00 UTC"
+      "run_timestamp": "2026-12-19 20:05 UTC"
     }
   ]
 }
