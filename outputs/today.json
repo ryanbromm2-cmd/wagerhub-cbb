@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 21:55 UTC",
+  "generated_at": "2026-12-21 23:29 UTC",
   "date": "2026-12-21",
   "game_count": 9,
   "games": [
@@ -10,20 +10,42 @@
       "home_team": "Vanderbilt Commodores",
       "game_time": "5:00 PM ET",
       "neutral_site": false,
-      "status": "scheduled",
+      "status": "live",
       "ensemble_total": 142.5,
       "predicted_away_score": 69.5,
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 153.5,
+      "market_total": 156.5,
+      "sportsbook": "Consensus",
+      "over_odds": -105,
+      "under_odds": -125,
+      "differential": -14.0,
+      "abs_differential": 14.0,
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-12-21 23:29 UTC"
+    },
+    {
+      "game_id": "401911216",
+      "game_date": "2026-12-21",
+      "away_team": "George Washington Revolutionaries",
+      "home_team": "Utah State Aggies",
+      "game_time": "6:30 PM ET",
+      "neutral_site": true,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 71.2,
+      "predicted_home_score": 71.2,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": 156.5,
       "sportsbook": "Consensus",
       "over_odds": -110,
       "under_odds": -110,
-      "differential": -11.0,
-      "abs_differential": 11.0,
+      "differential": -14.0,
+      "abs_differential": 14.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-21 21:55 UTC"
+      "run_timestamp": "2026-12-21 23:29 UTC"
     },
     {
       "game_id": "401906874",
@@ -40,34 +62,12 @@
       "confidence_score": 0.28,
       "market_total": 149.5,
       "sportsbook": "Consensus",
-      "over_odds": -105,
-      "under_odds": -115,
+      "over_odds": -107,
+      "under_odds": -113,
       "differential": -7.0,
       "abs_differential": 7.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-21 21:55 UTC"
-    },
-    {
-      "game_id": "401909748",
-      "game_date": "2026-12-21",
-      "away_team": "Northern Illinois Huskies",
-      "home_team": "Arizona Wildcats",
-      "game_time": "9:00 PM ET",
-      "neutral_site": false,
-      "status": "scheduled",
-      "ensemble_total": 142.5,
-      "predicted_away_score": 69.5,
-      "predicted_home_score": 73.0,
-      "predicted_possessions": 68.5,
-      "confidence_score": 0.28,
-      "market_total": 149.5,
-      "sportsbook": "Consensus",
-      "over_odds": -110,
-      "under_odds": -110,
-      "differential": -7.0,
-      "abs_differential": 7.0,
-      "edge_side": "UNDER",
-      "run_timestamp": "2026-12-21 21:55 UTC"
+      "run_timestamp": "2026-12-21 23:29 UTC"
     },
     {
       "game_id": "401906777",
@@ -84,12 +84,34 @@
       "confidence_score": 0.28,
       "market_total": 147.5,
       "sportsbook": "Consensus",
-      "over_odds": -111,
-      "under_odds": -109,
+      "over_odds": -107,
+      "under_odds": -113,
       "differential": -5.0,
       "abs_differential": 5.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-21 21:55 UTC"
+      "run_timestamp": "2026-12-21 23:29 UTC"
+    },
+    {
+      "game_id": "401909748",
+      "game_date": "2026-12-21",
+      "away_team": "Northern Illinois Huskies",
+      "home_team": "Arizona Wildcats",
+      "game_time": "9:00 PM ET",
+      "neutral_site": false,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 69.5,
+      "predicted_home_score": 73.0,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": 147.0,
+      "sportsbook": "Consensus",
+      "over_odds": -110,
+      "under_odds": -110,
+      "differential": -4.5,
+      "abs_differential": 4.5,
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-12-21 23:29 UTC"
     },
     {
       "game_id": "401921771",
@@ -104,14 +126,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 144.5,
+      "market_total": 144.0,
       "sportsbook": "Consensus",
-      "over_odds": -105,
-      "under_odds": -116,
-      "differential": -2.0,
-      "abs_differential": 2.0,
+      "over_odds": -108,
+      "under_odds": -112,
+      "differential": -1.5,
+      "abs_differential": 1.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-21 21:55 UTC"
+      "run_timestamp": "2026-12-21 23:29 UTC"
     },
     {
       "game_id": "401921726",
@@ -133,7 +155,7 @@
       "differential": null,
       "abs_differential": null,
       "edge_side": null,
-      "run_timestamp": "2026-12-21 21:55 UTC"
+      "run_timestamp": "2026-12-21 23:29 UTC"
     },
     {
       "game_id": "401920814",
@@ -155,29 +177,7 @@
       "differential": null,
       "abs_differential": null,
       "edge_side": null,
-      "run_timestamp": "2026-12-21 21:55 UTC"
-    },
-    {
-      "game_id": "401911216",
-      "game_date": "2026-12-21",
-      "away_team": "Utah State Aggies",
-      "home_team": "George Washington Revolutionaries",
-      "game_time": "6:30 PM ET",
-      "neutral_site": true,
-      "status": "scheduled",
-      "ensemble_total": 142.5,
-      "predicted_away_score": 71.2,
-      "predicted_home_score": 71.2,
-      "predicted_possessions": 68.5,
-      "confidence_score": 0.28,
-      "market_total": null,
-      "sportsbook": null,
-      "over_odds": null,
-      "under_odds": null,
-      "differential": null,
-      "abs_differential": null,
-      "edge_side": null,
-      "run_timestamp": "2026-12-21 21:55 UTC"
+      "run_timestamp": "2026-12-21 23:29 UTC"
     },
     {
       "game_id": "401909692",
@@ -199,7 +199,7 @@
       "differential": null,
       "abs_differential": null,
       "edge_side": null,
-      "run_timestamp": "2026-12-21 21:55 UTC"
+      "run_timestamp": "2026-12-21 23:29 UTC"
     }
   ]
 }
