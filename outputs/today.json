@@ -1,51 +1,6 @@
 {
-  "generated_at": "2026-12-23 21:51 UTC",
-  "date": "2026-12-23",
-  "game_count": 2,
-  "games": [
-    {
-      "game_id": "401920578",
-      "game_date": "2026-12-23",
-      "away_team": "Georgetown Hoyas",
-      "home_team": "UConn Huskies",
-      "game_time": "3:00 PM ET",
-      "neutral_site": false,
-      "status": "live",
-      "ensemble_total": 142.5,
-      "predicted_away_score": 69.5,
-      "predicted_home_score": 73.0,
-      "predicted_possessions": 68.5,
-      "confidence_score": 0.28,
-      "market_total": 144.5,
-      "sportsbook": "Consensus",
-      "over_odds": -104,
-      "under_odds": -124,
-      "differential": -2.0,
-      "abs_differential": 2.0,
-      "edge_side": "UNDER",
-      "run_timestamp": "2026-12-23 21:51 UTC"
-    },
-    {
-      "game_id": "401920577",
-      "game_date": "2026-12-23",
-      "away_team": "St. John's Red Storm",
-      "home_team": "Seton Hall Pirates",
-      "game_time": "8:00 PM ET",
-      "neutral_site": false,
-      "status": "scheduled",
-      "ensemble_total": 142.5,
-      "predicted_away_score": 69.5,
-      "predicted_home_score": 73.0,
-      "predicted_possessions": 68.5,
-      "confidence_score": 0.28,
-      "market_total": 141.0,
-      "sportsbook": "Consensus",
-      "over_odds": -108,
-      "under_odds": -112,
-      "differential": 1.5,
-      "abs_differential": 1.5,
-      "edge_side": "OVER",
-      "run_timestamp": "2026-12-23 21:51 UTC"
-    }
-  ]
+  "generated_at": "2026-12-24 02:20 UTC",
+  "date": "2026-12-24",
+  "game_count": 0,
+  "games": []
 }
