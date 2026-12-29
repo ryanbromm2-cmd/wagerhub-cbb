@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 21:01 UTC",
+  "generated_at": "2026-12-29 22:36 UTC",
   "date": "2026-12-29",
   "game_count": 13,
   "games": [
@@ -23,7 +23,7 @@
       "differential": -26.0,
       "abs_differential": 26.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     },
     {
       "game_id": "401921830",
@@ -45,7 +45,7 @@
       "differential": -24.0,
       "abs_differential": 24.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     },
     {
       "game_id": "401920815",
@@ -60,21 +60,21 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 165.0,
+      "market_total": 164.0,
       "sportsbook": "Consensus",
-      "over_odds": -112,
-      "under_odds": -108,
-      "differential": -22.5,
-      "abs_differential": 22.5,
+      "over_odds": -113,
+      "under_odds": -107,
+      "differential": -21.5,
+      "abs_differential": 21.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     },
     {
-      "game_id": "401925102",
+      "game_id": "401918095",
       "game_date": "2026-12-29",
-      "away_team": "Texas A&M-Corpus Christi Islanders",
-      "home_team": "Houston Cougars",
-      "game_time": "2:00 PM ET",
+      "away_team": "Virginia Cavaliers",
+      "home_team": "Clemson Tigers",
+      "game_time": "12:00 PM ET",
       "neutral_site": false,
       "status": "live",
       "ensemble_total": 142.5,
@@ -82,36 +82,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 156.5,
+      "market_total": 158.5,
       "sportsbook": "Consensus",
-      "over_odds": 105,
-      "under_odds": -135,
-      "differential": -14.0,
-      "abs_differential": 14.0,
+      "over_odds": -109,
+      "under_odds": -111,
+      "differential": -16.0,
+      "abs_differential": 16.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
-    },
-    {
-      "game_id": "401909795",
-      "game_date": "2026-12-29",
-      "away_team": "LSU New Orleans Privateers",
-      "home_team": "Kansas Jayhawks",
-      "game_time": "8:00 PM ET",
-      "neutral_site": false,
-      "status": "scheduled",
-      "ensemble_total": 142.5,
-      "predicted_away_score": 69.5,
-      "predicted_home_score": 73.0,
-      "predicted_possessions": 68.5,
-      "confidence_score": 0.28,
-      "market_total": 156.0,
-      "sportsbook": "Consensus",
-      "over_odds": -108,
-      "under_odds": -112,
-      "differential": -13.5,
-      "abs_differential": 13.5,
-      "edge_side": "UNDER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     },
     {
       "game_id": "401906875",
@@ -133,7 +111,7 @@
       "differential": -13.0,
       "abs_differential": 13.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     },
     {
       "game_id": "401917592",
@@ -148,14 +126,36 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
+      "market_total": 155.5,
+      "sportsbook": "Consensus",
+      "over_odds": -113,
+      "under_odds": -107,
+      "differential": -13.0,
+      "abs_differential": 13.0,
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-12-29 22:36 UTC"
+    },
+    {
+      "game_id": "401909795",
+      "game_date": "2026-12-29",
+      "away_team": "LSU New Orleans Privateers",
+      "home_team": "Kansas Jayhawks",
+      "game_time": "8:00 PM ET",
+      "neutral_site": false,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 69.5,
+      "predicted_home_score": 73.0,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
       "market_total": 155.0,
       "sportsbook": "Consensus",
-      "over_odds": -107,
-      "under_odds": -113,
+      "over_odds": -108,
+      "under_odds": -112,
       "differential": -12.5,
       "abs_differential": 12.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     },
     {
       "game_id": "401921190",
@@ -170,14 +170,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 153.0,
+      "market_total": 153.5,
       "sportsbook": "Consensus",
-      "over_odds": -110,
-      "under_odds": -109,
-      "differential": -10.5,
-      "abs_differential": 10.5,
+      "over_odds": -105,
+      "under_odds": -115,
+      "differential": -11.0,
+      "abs_differential": 11.0,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     },
     {
       "game_id": "401918094",
@@ -199,7 +199,7 @@
       "differential": -8.5,
       "abs_differential": 8.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     },
     {
       "game_id": "401926140",
@@ -214,14 +214,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 147.5,
+      "market_total": 147.0,
       "sportsbook": "Consensus",
-      "over_odds": -105,
-      "under_odds": -115,
-      "differential": -5.0,
-      "abs_differential": 5.0,
+      "over_odds": -115,
+      "under_odds": -105,
+      "differential": -4.5,
+      "abs_differential": 4.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     },
     {
       "game_id": "401906778",
@@ -236,14 +236,14 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 147.0,
+      "market_total": 146.0,
       "sportsbook": "Consensus",
-      "over_odds": -107,
-      "under_odds": -113,
-      "differential": -4.5,
-      "abs_differential": 4.5,
+      "over_odds": -106,
+      "under_odds": -115,
+      "differential": -3.5,
+      "abs_differential": 3.5,
       "edge_side": "UNDER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     },
     {
       "game_id": "401906859",
@@ -258,21 +258,21 @@
       "predicted_home_score": 73.0,
       "predicted_possessions": 68.5,
       "confidence_score": 0.28,
-      "market_total": 140.0,
+      "market_total": 139.5,
       "sportsbook": "Consensus",
-      "over_odds": -109,
-      "under_odds": -111,
-      "differential": 2.5,
-      "abs_differential": 2.5,
+      "over_odds": -105,
+      "under_odds": -115,
+      "differential": 3.0,
+      "abs_differential": 3.0,
       "edge_side": "OVER",
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     },
     {
-      "game_id": "401918095",
+      "game_id": "401925102",
       "game_date": "2026-12-29",
-      "away_team": "Virginia Cavaliers",
-      "home_team": "Clemson Tigers",
-      "game_time": "12:00 PM ET",
+      "away_team": "Texas A&M-Corpus Christi Islanders",
+      "home_team": "Houston Cougars",
+      "game_time": "2:00 PM ET",
       "neutral_site": false,
       "status": "live",
       "ensemble_total": 142.5,
@@ -287,7 +287,7 @@
       "differential": null,
       "abs_differential": null,
       "edge_side": null,
-      "run_timestamp": "2026-12-29 21:01 UTC"
+      "run_timestamp": "2026-12-29 22:36 UTC"
     }
   ]
 }
