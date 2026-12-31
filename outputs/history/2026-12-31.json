@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-31 02:21 UTC",
+  "date": "2026-12-31",
+  "game_count": 1,
+  "games": [
+    {
+      "game_id": "401920583",
+      "game_date": "2026-12-31",
+      "away_team": "UConn Huskies",
+      "home_team": "Butler Bulldogs",
+      "game_time": "7:00 PM ET",
+      "neutral_site": false,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 69.5,
+      "predicted_home_score": 73.0,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": 146.0,
+      "sportsbook": "Consensus",
+      "over_odds": -110,
+      "under_odds": -110,
+      "differential": -3.5,
+      "abs_differential": 3.5,
+      "edge_side": "UNDER",
+      "run_timestamp": "2026-12-31 02:21 UTC"
+    }
+  ]
+}
