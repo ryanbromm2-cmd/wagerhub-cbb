@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 02:33 UTC",
+  "generated_at": "2027-01-01 21:06 UTC",
   "date": "2027-01-01",
   "game_count": 1,
   "games": [
@@ -10,7 +10,7 @@
       "home_team": "Utah State Aggies",
       "game_time": "4:00 PM ET",
       "neutral_site": false,
-      "status": "scheduled",
+      "status": "live",
       "ensemble_total": 142.5,
       "predicted_away_score": 69.5,
       "predicted_home_score": 73.0,
@@ -23,7 +23,7 @@
       "differential": null,
       "abs_differential": null,
       "edge_side": null,
-      "run_timestamp": "2027-01-01 02:33 UTC"
+      "run_timestamp": "2027-01-01 21:06 UTC"
     }
   ]
 }
