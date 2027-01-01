@@ -1,0 +1,29 @@
+{
+  "generated_at": "2027-01-01 02:33 UTC",
+  "date": "2027-01-01",
+  "game_count": 1,
+  "games": [
+    {
+      "game_id": "401929294",
+      "game_date": "2027-01-01",
+      "away_team": "Westminster (UT) Griffins",
+      "home_team": "Utah State Aggies",
+      "game_time": "4:00 PM ET",
+      "neutral_site": false,
+      "status": "scheduled",
+      "ensemble_total": 142.5,
+      "predicted_away_score": 69.5,
+      "predicted_home_score": 73.0,
+      "predicted_possessions": 68.5,
+      "confidence_score": 0.28,
+      "market_total": null,
+      "sportsbook": null,
+      "over_odds": null,
+      "under_odds": null,
+      "differential": null,
+      "abs_differential": null,
+      "edge_side": null,
+      "run_timestamp": "2027-01-01 02:33 UTC"
+    }
+  ]
+}
